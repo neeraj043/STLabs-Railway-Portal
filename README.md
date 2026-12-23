@@ -7,6 +7,8 @@ A full-stack railway booking application built as a hands-on software testing la
 The passenger-train hero photograph is by [Harshul12345](https://commons.wikimedia.org/wiki/User:Harshul12345), sourced from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Howrah_Puri_Vande_Bharat_Express_standing_at_Bhadrak.jpg) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## What’s included
+## What’s included
+## What’s included
 
 - Search direct trains for all 132 ordered origin/destination combinations between the 12 timetable stations (a station cannot be both origin and destination), with daily availability seeded for the next 30 days.
 - Create an account and sign in with a server-side session and CSRF protection.
